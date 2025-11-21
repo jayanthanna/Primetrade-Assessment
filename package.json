@@ -1,0 +1,17 @@
+{
+  "name": "primetrade",
+  "version": "1.0.0",
+  "description": "A scalable REST API with Authentication & Role-Based Access Control, built with the MERN stack. This project demonstrates secure backend development practices with a modern, responsive frontend interface.",
+  "main": "index.js",
+  "scripts": {
+    "frontend": "cd frontend && npm run dev",
+    "backend": "cd backend && npm run dev",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
